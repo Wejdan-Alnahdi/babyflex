@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head> 
+    <meta charset="utf-8">
+    <title>Contact Us</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   
+    <link rel="stylesheet" type="text/css" href="styleContact.css">
+    <script src="https://kit.fontawesome.com/062698fc15.js" crossorigin="anonymous"></script>
+    
+</head>
+
+<body>
+    <header>
+        <nav>
+            <h3 class="webName">BABYFLIX</h3>
+            <ul>
+                <li><a href="index.html">Welcome</a></li>
+                <li><a href="main.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+            <div class="search">
+                <form id="getComp">
+                    <button type="submit">search</button>
+                    <!-- <input type="submit" value="Submit" id="searchButton"> -->
+                </form> 
+                <!-- <input type="text" placeholder="Search"> -->
+            </div>
+        </nav>
+    </header>
+    <div class="container" id="con">
+        <form id="insertForm" method="post" action="/insert">
+
+            <h1>Contact Us</h1>
+            <div class="row">
+                <input name="firstName" type="text" id="firstName" placeholder="First Name" required>
+                <input name="lastName" type="text" id="lastName" placeholder="Last Name" required>
+            </div>
+            <div class="row">
+                <input name="email" type="email" id="email" placeholder="Email" required>
+                <input name="phoneNumber" type="phone" id="phoneNumber" placeholder="Phone Number" required>
+            </div>
+            <div class="row">
+                <label>
+                    <input type="date" id="birthday" name="birthday" placeholder="Birthday" required>
+                </label>
+                <aside class="radioEl">
+                    <label>
+                        <input name="gender" type="radio" id="female" value="female" checked>
+                        Female
+                    </label>
+                    <label>
+                        <input name="gender" type="radio" id="male" value="male">
+                        Male
+                    </label>
+                </aside>
+
+            </div>
+            <div class="row">
+                <h4>Type Your Message Here:</h4>
+                <label class="language">
+                    <select title="language" name="language" id="language">
+                        <option value="Arabic">Arabic</option>
+                        <option value="English">English</option>
+                        <option value="French">French</option>
+                    </select>
+                </label>
+                <textarea id="message" name="message" rows="5" placeholder="Message" required></textarea>
+            </div>
+            <!-- <button type="submit">Insert Data</button> -->
+            <input type="submit" class="btn" value="Submit" id="submitButton">
+        </form>
+
+    </div>
+
+    <script src="script.js"></script>
+
+
+</body>
+
+</html>

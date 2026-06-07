@@ -1,0 +1,239 @@
+* {
+    margin: 0;
+    padding: 0;
+
+}
+
+.load {
+    animation: slide 2s;
+}
+header {
+    position: relative;
+    width: 100%;
+    height: 3%;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+/*nav*/
+header nav {
+    width: 95%;
+    margin: auto;
+    padding-top: 2%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header nav .webName {
+    width: 20%;
+    height: 100%;
+    color: #fc8bb6;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-start;
+}
+
+header nav ul {
+    width: 60%;
+    height: 100%;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+header nav ul li {
+    padding: 3px 10px;
+    list-style-type: none;
+}
+
+header nav ul li a {
+    color: #fc8bb6;
+    text-decoration: none;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+    transition: all .3s ease-in-out;
+
+}
+
+header nav ul li a:hover {
+    color: teal;
+
+}
+
+header nav .search {
+    width: 20%;
+    height: 100%;
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-end;
+}
+
+header nav .search input {
+    width: 90%;
+    padding: 5px 0px 3px 15px;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+}
+.slider {
+    position: relative;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 100vh;
+    background-image: url('images/welcomeImg/tangled2.jpg');
+    animation: slide 30s Linear infinite;
+
+}
+
+.content {
+    color: #fff;
+    width: 100%;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.5);
+
+
+}
+
+.principal {
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    position: absolute;
+    letter-spacing: 5px;
+    text-align: center;
+}
+
+.principal h1 span {
+    color: #ca7aa5d0;
+
+}
+
+.principal h1 {
+    font-size: 60px;
+    margin-bottom: 0px;
+}
+
+.principal p {
+    font-size: 18px;
+    padding-bottom: 10px;
+    text-align: center;
+}
+
+.principal button {
+    color: white;
+    border: none;
+    outline: none;
+    font-size: 18px;
+    background-color: #9beba3d3;
+    padding: 14px 22px;
+    text-transform: uppercase;
+    border-radius: 25px;
+    transition: .5s;
+
+}
+
+.principal button:hover {
+    background-color: #008c0e;
+}
+
+.music {
+    display: none;
+}
+
+@keyframes slide {
+    0% {
+        background-image: url('images/welcomeImg/tangled2.jpg');
+    }
+
+    20% {
+        background-image: url('images/welcomeImg/tangled2.jpg');
+    }
+
+    30% {
+        background-image: url('images/welcomeImg/Moana.jpg');
+    }
+
+    45% {
+        background-image: url('images/welcomeImg/Moana.jpg');
+    }
+
+    55% {
+        background-image: url('images/welcomeImg/frozen1.jpg');
+    }
+
+    70% {
+        background-image: url('images/welcomeImg/frozen1.jpg');
+    }
+
+    80% {
+        background-image: url('images/welcomeImg/lilo.jpg');
+    }
+
+    90% {
+        background-image: url('images/welcomeImg/lilo.jpg');
+    }
+
+    95% {
+        background-image: url('images/welcomeImg/coco.jpg');
+    }
+
+    100% {
+        background-image: url('images/welcomeImg/coco.jpg');
+    }
+}
+@media only screen and (max-width: 1250px) {
+    header .cards {
+        overflow-x: auto;
+    }
+}
+
+@media only screen and (max-width: 550px) {
+    header nav ul li {
+        padding: 3px 7px;
+    }
+
+    header nav ul li a {
+        font-size: 9px;
+    }
+}
+
+@media only screen and (max-width: 400px) {
+    header nav ul li {
+        padding: 3px 7px;
+    }
+
+    header nav ul li a {
+        font-size: 9px;
+    }
+
+    header nav {
+        height: 14%;
+        flex-wrap: wrap;
+    }
+    header nav .webName {
+        width: 100%;
+        height: 45%;
+        align-items: flex-end;
+        justify-content: center;
+    }
+    header nav ul {
+        width: 100%;
+        height: 20%;
+    }
+    header nav .search {
+        width: 100%;
+        height: 30%;
+        justify-content: center;
+    }
+    header section {
+        height: 40%;
+    }
+    header .cards {
+        width: 95%;
+        height: 46%;
+    }
+
+}
